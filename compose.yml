@@ -7,7 +7,7 @@ x-security: &security
 services:
 
   db:
-    image: postgres:18
+    image: postgres:19
     restart: always
     <<: *security
     cap_add: [CHOWN, DAC_READ_SEARCH, FOWNER, SETGID, SETUID]
